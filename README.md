@@ -1,20 +1,43 @@
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/branding/hero-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/branding/hero-light.svg" />
-    <img alt="Do Nam — Industrial Automation & Electrical Design Engineer" src="./assets/branding/hero-dark.svg" width="100%" />
-  </picture>
+  <a href="https://donam1209.github.io/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/branding/hero-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/branding/hero-light.svg" />
+      <img alt="Do Nam (NAM.DO) — Electrical & Automation Engineer" src="./assets/branding/hero-dark.svg" width="100%" />
+    </picture>
+  </a>
+  <p>
+    <a href="https://donam1209.github.io/"><strong>Personal Website</strong></a>
+    &nbsp;·&nbsp;
+    <a href="https://donam1209.github.io/archive-project.html">Engineering Portfolio</a>
+    &nbsp;·&nbsp;
+    <a href="https://donam1209.github.io/archive-blog.html">Technical Blog</a>
+    &nbsp;·&nbsp;
+    <a href="https://donam1209.github.io/archive-lab.html">NAM.DO — Tech Lab</a>
+  </p>
 </div>
 
 <br />
 
 ## About Me
 
-I am **Do Nam (Đỗ Nam)**, an **Industrial Automation and Electrical Design Engineer** working at the intersection of industrial engineering, software development, and artificial intelligence.
+I am **Do Nam**, an **Electrical and Automation Engineer** and a graduate of the **University of Transport and Communications (UTC)**, with an academic background in **Control Engineering and Automation**.
 
-My work focuses on designing reliable industrial control systems, developing engineering software, and transforming traditional electrical engineering workflows through intelligent automation. I am particularly focused on electrical design automation, industrial control systems, structured engineering data infrastructure, industrial communication, and AI-assisted engineering.
+My professional interests lie at the intersection of industrial automation, electrical engineering, software development, and artificial intelligence. I focus on developing reliable industrial control systems, designing electrical engineering solutions, and exploring intelligent technologies that improve engineering workflows, operational efficiency, and system maintainability.
 
-Beyond conventional industrial automation, I explore how software architecture, intelligent agents, and computational methods can elevate engineering productivity, technical decision-making, and long-term system reliability. My objective is to contribute to integrated engineering ecosystems where industrial hardware, software platforms, and artificial intelligence operate together seamlessly.
+Beyond traditional engineering, I am passionate about developing software tools, automating technical processes, and integrating artificial intelligence into practical industrial applications. Through **[NAM.DO](https://donam1209.github.io/)**, my personal digital space, I share engineering projects, technical knowledge, research interests, experiments, and my journey of continuous professional development.
+
+---
+
+## Education
+
+| Institution | Details |
+| :--- | :--- |
+| **University** | **[University of Transport and Communications (UTC)](https://www.utc.edu.vn/)** |
+| **Faculty** | Faculty of Electrical-Electronic Engineering |
+| **Field of Study** | Control Engineering and Automation |
+| **Academic Status** | Graduate |
+| **Location** | Vietnam |
 
 ---
 
@@ -41,7 +64,7 @@ Beyond conventional industrial automation, I explore how software architecture, 
 | **HMI, SCADA & Industrial Visualization** | Industrial HMI development (Weintek, Delta), P&ID-oriented process visualization, real-time operational monitoring, alarm/event management, and operator-focused interface design. |
 | **Industrial Communication & Connectivity** | Modbus RTU / TCP, RS-485, Industrial Ethernet, S7 PLC communication, PLC-to-PLC integration, and local/remote industrial data acquisition. |
 
-### Software Engineering & Applied R&D
+### Digital Engineering, Software & Applied R&D
 
 | Domain | Focus Areas |
 | :--- | :--- |
@@ -52,7 +75,7 @@ Beyond conventional industrial automation, I explore how software architecture, 
 
 ## Selected Engineering Initiatives
 
-> Most production and commercial engineering platforms are developed in private repositories to respect engineering confidentiality and intellectual property boundaries. Below is an overview of active initiatives and technical focus areas.
+> Most production and commercial engineering platforms are maintained in private repositories to respect engineering confidentiality and intellectual property boundaries. Below is an overview of active initiatives and technical focus areas.
 
 | Initiative | Scope & Engineering Objective | Status |
 | :--- | :--- | :--- |
@@ -101,17 +124,24 @@ Beyond conventional industrial automation, I explore how software architecture, 
 
 ---
 
-## Professional Activity & Contact
+## Digital Space & Contact
 
+### NAM.DO — Personal Digital Space
+
+A personal digital space dedicated to engineering, industrial automation, software development, artificial intelligence, technical exploration, and continuous learning.
+
+- **Personal Website:** [donam1209.github.io](https://donam1209.github.io/)
+- **Engineering Portfolio:** [donam1209.github.io/archive-project.html](https://donam1209.github.io/archive-project.html)
+- **Technical Blog:** [donam1209.github.io/archive-blog.html](https://donam1209.github.io/archive-blog.html)
+- **NAM.DO — Tech Lab:** [donam1209.github.io/archive-lab.html](https://donam1209.github.io/archive-lab.html)
 - **GitHub:** [github.com/donam1209](https://github.com/donam1209)
-- **Brand Documentation:** [Brand Guidelines](./docs/BRAND_GUIDELINES.md) · [Profile Maintenance](./docs/PROFILE_MAINTENANCE.md)
-
-Open to technical discussions on **industrial automation, electrical design automation (EPLAN / CAD), industrial data systems, and AI-assisted engineering workflows**.
+- **Location:** Hanoi, Vietnam
+- **Documentation:** [Brand Guidelines](./docs/BRAND_GUIDELINES.md) · [Profile Maintenance](./docs/PROFILE_MAINTENANCE.md)
 
 ---
 
 <div align="center">
-  <img src="./assets/branding/brand-mark.svg" alt="Do Nam Brand Mark" width="36" />
+  <img src="./assets/branding/brand-mark.svg" alt="NAM.DO Brand Mark" width="36" />
   <br />
-  <sub><strong>DO NAM</strong> — Engineering Intelligence. Automating Complexity. Building the Future.</sub>
+  <sub><strong>NAM.DO</strong> · <strong>DO NAM</strong> — Engineering the Future.</sub>
 </div>

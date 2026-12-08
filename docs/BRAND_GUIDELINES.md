@@ -4,12 +4,14 @@
 
 | Element | Definition |
 | :--- | :--- |
-| **Primary Identity** | **DO NAM** (Đỗ Nam) |
-| **Professional Title** | Industrial Automation & Electrical Design Engineer |
-| **Professional Domain** | Industrial Automation & Electrical Engineering |
-| **Innovation Domain** | Engineering Software & Intelligent Systems |
+| **Personal Brand** | **NAM.DO** |
+| **Professional Identity** | **DO NAM** |
+| **Professional Title** | Electrical & Automation Engineer |
+| **Academic Background** | University of Transport and Communications (UTC) — Control Engineering and Automation |
+| **Location** | Hanoi, Vietnam |
+| **Website** | `https://donam1209.github.io/` |
 | **Brand Concept** | `ENGINEERING × SOFTWARE × INTELLIGENCE` |
-| **Brand Signature** | *Engineering Intelligence. Automating Complexity. Building the Future.* |
+| **Brand Signature** | *Engineering the Future.* |
 
 ## 02. Positioning Principles
 
