@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-labelledby="arch-title arch-desc">
+  <title id="arch-title">Integrated Engineering Ecosystem Architecture</title>
+  <desc id="arch-desc">Three interconnected engineering domains: Industrial Systems, Engineering Software, and Intelligent Automation.</desc>
+
+  <defs>
+    <linearGradient id="archBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#05080F"/>
+      <stop offset="100%" stop-color="#0B1220"/>
+    </linearGradient>
+    <pattern id="archGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1E293B" stroke-width="0.6" stroke-opacity="0.4"/>
+    </pattern>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .sans { font-family: 'Space Grotesk', 'Inter', 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; }
+      .bus-flow {
+        stroke-dasharray: 6 8;
+        animation: flowX 3.5s linear infinite;
+      }
+      @keyframes flowX {
+        from { stroke-dashoffset: 28; }
+        to { stroke-dashoffset: 0; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .bus-flow { animation: none; }
+      }
+    </style>
+  </defs>
+
+  <rect width="1200" height="320" rx="12" fill="url(#archBg)"/>
+  <rect width="1200" height="320" rx="12" fill="url(#archGrid)"/>
+  <rect x="1" y="1" width="1198" height="318" rx="11" fill="none" stroke="#1E293B" stroke-width="1.2"/>
+
+  <!-- Header -->
+  <text x="36" y="34" class="mono" font-size="11" fill="#64748B" letter-spacing="1.6">SYSTEM ARCHITECTURE // INTEGRATED ENGINEERING ECOSYSTEM</text>
+  <text x="1164" y="34" text-anchor="end" class="mono" font-size="11" fill="#00D9FF" letter-spacing="1.2">ENGINEERING × SOFTWARE × INTELLIGENCE</text>
+  <line x1="36" y1="46" x2="1164" y2="46" stroke="#1E293B" stroke-width="1"/>
+
+  <!-- Connectors between pillars -->
+  <g fill="none" stroke-width="1.8">
+    <line x1="378" y1="168" x2="430" y2="168" stroke="#1E293B"/>
+    <line x1="378" y1="168" x2="430" y2="168" stroke="#00D9FF" class="bus-flow"/>
+    <polygon points="430,168 421,163 421,173" fill="#00D9FF"/>
+
+    <line x1="770" y1="168" x2="822" y2="168" stroke="#1E293B"/>
+    <line x1="770" y1="168" x2="822" y2="168" stroke="#2563EB" class="bus-flow"/>
+    <polygon points="822,168 813,163 813,173" fill="#2563EB"/>
+  </g>
+
+  <!-- Pillar 1: Industrial Foundation -->
+  <g transform="translate(36, 66)">
+    <rect width="342" height="206" rx="8" fill="#0B1220" stroke="#1E293B" stroke-width="1.2"/>
+    <rect width="342" height="4" rx="2" fill="#64748B"/>
+    <text x="20" y="30" class="mono" font-size="10.5" fill="#94A3B8" letter-spacing="1.4">LAYER 01 // FIELD &amp; DESIGN</text>
+    <text x="20" y="54" class="sans" font-size="17" font-weight="700" fill="#F8FAFC">Industrial Engineering</text>
+
+    <g transform="translate(20, 74)">
+      <rect width="302" height="32" rx="4" fill="#111827" stroke="#1E293B"/>
+      <circle cx="14" cy="16" r="3" fill="#00D9FF"/>
+      <text x="28" y="20" class="mono" font-size="11" fill="#CBD5E1">PLC Control · S7-1200 · Delta · MELSEC</text>
+
+      <rect y="42" width="302" height="32" rx="4" fill="#111827" stroke="#1E293B"/>
+      <circle cx="14" cy="58" r="3" fill="#00D9FF"/>
+      <text x="28" y="62" class="mono" font-size="11" fill="#CBD5E1">Electrical Panels · EPLAN P8 · AutoCAD</text>
+
+      <rect y="84" width="302" height="32" rx="4" fill="#111827" stroke="#1E293B"/>
+      <circle cx="14" cy="100" r="3" fill="#00D9FF"/>
+      <text x="28" y="104" class="mono" font-size="11" fill="#CBD5E1">HMI · Modbus RTU/TCP · Industrial LAN</text>
+    </g>
+  </g>
+
+  <!-- Pillar 2: Engineering Software -->
+  <g transform="translate(430, 66)">
+    <rect width="340" height="206" rx="8" fill="#0B1220" stroke="#2563EB" stroke-opacity="0.7" stroke-width="1.2"/>
+    <rect width="340" height="4" rx="2" fill="#2563EB"/>
+    <text x="20" y="30" class="mono" font-size="10.5" fill="#60A5FA" letter-spacing="1.4">LAYER 02 // AUTOMATION &amp; DATA</text>
+    <text x="20" y="54" class="sans" font-size="17" font-weight="700" fill="#F8FAFC">Engineering Software</text>
+
+    <g transform="translate(20, 74)">
+      <rect width="300" height="32" rx="4" fill="#111827" stroke="#1E293B"/>
+      <circle cx="14" cy="16" r="3" fill="#2563EB"/>
+      <text x="28" y="20" class="mono" font-size="11" fill="#CBD5E1">Schematic &amp; CAD Automation Engines</text>
+
+      <rect y="42" width="300" height="32" rx="4" fill="#111827" stroke="#1E293B"/>
+      <circle cx="14" cy="58" r="3" fill="#2563EB"/>
+      <text x="28" y="62" class="mono" font-size="11" fill="#CBD5E1">Component Intelligence &amp; BOM Systems</text>
+
+      <rect y="84" width="300" height="32" rx="4" fill="#111827" stroke="#1E293B"/>
+      <circle cx="14" cy="100" r="3" fill="#2563EB"/>
+      <text x="28" y="104" class="mono" font-size="11" fill="#CBD5E1">Python · C# · Node.js · SQLite · APIs</text>
+    </g>
+  </g>
+
+  <!-- Pillar 3: Intelligent Automation -->
+  <g transform="translate(822, 66)">
+    <rect width="342" height="206" rx="8" fill="#0B1220" stroke="#00D9FF" stroke-opacity="0.75" stroke-width="1.2"/>
+    <rect width="342" height="4" rx="2" fill="#00D9FF"/>
+    <text x="20" y="30" class="mono" font-size="10.5" fill="#00D9FF" letter-spacing="1.4">LAYER 03 // INTELLIGENT CORE</text>
+    <text x="20" y="54" class="sans" font-size="17" font-weight="700" fill="#F8FAFC">AI-Assisted Systems</text>
+
+    <g transform="translate(20, 74)">
+      <rect width="302" height="32" rx="4" fill="#111827" stroke="#1E293B"/>
+      <circle cx="14" cy="16" r="3" fill="#00D9FF"/>
+      <text x="28" y="20" class="mono" font-size="11" fill="#CBD5E1">Agentic Engineering Workflows &amp; MCP</text>
+
+      <rect y="42" width="302" height="32" rx="4" fill="#111827" stroke="#1E293B"/>
+      <circle cx="14" cy="58" r="3" fill="#00D9FF"/>
+      <text x="28" y="62" class="mono" font-size="11" fill="#CBD5E1">Technical Document &amp; Drawing Analysis</text>
+
+      <rect y="84" width="302" height="32" rx="4" fill="#111827" stroke="#1E293B"/>
+      <circle cx="14" cy="100" r="3" fill="#00D9FF"/>
+      <text x="28" y="104" class="mono" font-size="11" fill="#CBD5E1">Decision Support &amp; Knowledge Systems</text>
+    </g>
+  </g>
+
+  <!-- Footer Telemetry Bus -->
+  <line x1="36" y1="292" x2="1164" y2="292" stroke="#1E293B" stroke-width="1"/>
+  <text x="36" y="308" class="mono" font-size="10" fill="#64748B" letter-spacing="1.2">PRECISION · RELIABILITY · ARCHITECTURE · AUTOMATION · MAINTAINABILITY</text>
+  <text x="1164" y="308" text-anchor="end" class="mono" font-size="10" fill="#64748B" letter-spacing="1.2">STATUS // ACTIVE R&amp;D</text>
+</svg>
